@@ -8,7 +8,7 @@ Building **[VoroniX](https://github.com/Yernazar-KBTU/VoroniX)**: AI chatbots co
 
 ## Activity
 
-![Yernazar's GitHub contributions](https://ghchart.rshah.org/2ea44f/Yernazar-KBTU)
+<img src="activity.svg" alt="Yernazar's GitHub contributions, last 6 months" width="398">
 
 ## Projects
 
