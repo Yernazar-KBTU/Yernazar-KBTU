@@ -7,7 +7,7 @@
     <linearGradient id="shade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".72"/><stop offset=".55" stop-color="#000" stop-opacity=".35"/><stop offset="1" stop-color="#000" stop-opacity=".05"/></linearGradient>
     <clipPath id="round"><rect width="830" height="230" rx="14"/></clipPath>
     <style>
-      .title{font-size:40px;font-weight:700;fill:#ffffff}
+      .title{font-family:SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;font-size:36px;font-weight:700;fill:#ffffff}.tag{fill:#7ee787}.typed{clip-path:inset(0 100% 0 0);animation:typeTitle 2.6s steps(25) .4s forwards}@keyframes typeTitle{to{clip-path:inset(0 0 0 0)}}.cursor{fill:#7ee787;animation:moveCursor 2.6s steps(25) .4s forwards,blink 1s steps(1) infinite}@keyframes moveCursor{to{transform:translateX(540px)}}
       .sub{font-size:22px;fill:#cfe8ff}
       .line{opacity:0}
       .l1{animation:show 8s infinite 0s}
@@ -44,7 +44,8 @@
     </g>
 
     <!-- text -->
-    <text class="title" x="40" y="105">Hi, I'm Yernazar</text>
+    <text class="title typed" x="40" y="105" textLength="540" lengthAdjust="spacingAndGlyphs"><tspan class="tag">#HelloWorld</tspan>, I'm Yernazar</text>
+    <rect class="cursor" x="44" y="76" width="4" height="36"/>
     <g class="sub">
       <g class="line l1"><text class="type" x="40" y="145">3rd-year student at KBTU · Almaty</text></g>
 {{SEASON_LINE}}
