@@ -11,10 +11,8 @@
 
 ## 🎁 About me
 
-- 🎓 3rd-year Software Engineering student at **KBTU**, Almaty
-- 🚀 Building **[VoroniX](https://github.com/Yernazar-KBTU/VoroniX)**: AI chatbots connected to a CRM
-- 🎮 Making painted 2D games in the browser ([Ashborn](https://github.com/Yernazar-KBTU/ashborn))
-- 🎯 Looking for a remote internship
+- 🎓 3rd-year student at **KBTU**, Almaty
+- 🤝 Open to collaborations and internships
 
 ## 🛠 Stack
 
