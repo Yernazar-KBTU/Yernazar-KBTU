@@ -14,7 +14,9 @@ import sys
 CELL = 12
 RIBBON = {"light": ("#d62839", "#ff6b6b"), "dark": ("#e5383b", "#ff8787")}
 SNOW = {"light": "#9cc3e6", "dark": "#ffffff"}
-FROST = {"light": "#8ec5ff", "dark": "#cfe8ff"}
+FROST = {"light": "#4a90d9", "dark": "#9fd0ff"}
+# snake body gradient (top-left -> bottom-right): packed snow
+SNOW_BODY = {"light": ("#e8f4ff", "#8cc4f5"), "dark": ("#ffffff", "#d6ecff")}
 
 
 def gifts(svg, mode):
@@ -72,15 +74,17 @@ def snowy_snake(svg, mode):
     defs = (
         "<defs>"
         '<linearGradient id="snowbody" x1="0" y1="0" x2="1" y2="1">'
-        '<stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d6ecff"/>'
+        f'<stop offset="0" stop-color="{SNOW_BODY[mode][0]}"/>'
+        f'<stop offset="1" stop-color="{SNOW_BODY[mode][1]}"/>'
         "</linearGradient>"
         '<filter id="frostglow" x="-50%" y="-50%" width="200%" height="200%">'
-        f'<feDropShadow dx="0" dy="0" stdDeviation="1.6" flood-color="{frost}" flood-opacity="0.9"/>'
+        f'<feDropShadow dx="0" dy="1" stdDeviation="1.2" flood-color="{frost}" flood-opacity="0.7"/>'
         "</filter>"
         "</defs>"
     )
     style = (
-        f".s{{fill:url(#snowbody);stroke:{frost};stroke-width:1px;filter:url(#frostglow)}}"
+        f".s{{fill:url(#snowbody);fill-opacity:1;opacity:1;stroke:{frost};stroke-width:1.6px;"
+        "filter:url(#frostglow)}"
     )
     svg = svg.replace("</style>", style + "</style>" + defs, 1)
     return svg
@@ -90,10 +94,6 @@ def hat_and_face(head_animation_css):
     # Drawn in head-cell coordinates (the head is a ~16x16 cell at the origin).
     return (
         f'<g style="{head_animation_css}">'
-        # eyes and rosy cheeks on the snowy head
-        '<circle cx="5.5" cy="8.6" r="1.3" fill="#1d3557"/><circle cx="10.5" cy="8.6" r="1.3" fill="#1d3557"/>'
-        '<circle cx="5.9" cy="8.2" r="0.45" fill="#fff"/><circle cx="10.9" cy="8.2" r="0.45" fill="#fff"/>'
-        '<circle cx="3.6" cy="11" r="1.1" fill="#ffadad" opacity=".8"/><circle cx="12.4" cy="11" r="1.1" fill="#ffadad" opacity=".8"/>'
         # Santa hat
         '<path d="M2.5 3.2 C4 -4 9 -9.5 17 -7.5 C13.5 -5.5 13 -1 13.5 3.2 Z" fill="#e63946"/>'
         '<path d="M8 -6.8 C10.5 -8.6 13.8 -8.8 17 -7.5" stroke="#b71c1c" stroke-width="0.9" fill="none" opacity=".6"/>'

@@ -9,8 +9,8 @@ Building **[VoroniX](https://github.com/Yernazar-KBTU/VoroniX)**: AI chatbots co
 ## 🎄 Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="snake-xmas-dark.svg">
-  <img src="snake-xmas.svg" alt="Snowy snake in a Santa hat unwrapping my contribution gifts">
+  <source media="(prefers-color-scheme: dark)" srcset="snake-snow-dark.svg">
+  <img src="snake-snow.svg" alt="Snowy snake in a Santa hat unwrapping my contribution gifts">
 </picture>
 
 ## Projects
