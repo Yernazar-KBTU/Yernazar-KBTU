@@ -6,11 +6,11 @@ Building **[VoroniX](https://github.com/Yernazar-KBTU/VoroniX)**: AI chatbots co
 
 **Stack:** TypeScript · JavaScript · Phaser
 
-## Activity
+## 🎄 Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="snake-dark.svg">
-  <img src="snake.svg" alt="Snake eating my contribution graph">
+  <source media="(prefers-color-scheme: dark)" srcset="snake-ny-dark.svg">
+  <img src="snake-ny.svg" alt="Snake in a Santa hat eating my contribution graph">
 </picture>
 
 ## Projects
