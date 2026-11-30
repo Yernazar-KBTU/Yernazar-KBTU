@@ -9,12 +9,12 @@
   <a href="mailto:y_altynbekov@kbtu.kz"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-## 🎁 About me
+## About me
 
-- 🎓 3rd-year student at **KBTU**, Almaty
-- 🤝 Open to collaborations and internships
+- 3rd-year student at **KBTU**, Almaty
+- Open to collaborations and internships
 
-## 🛠 Stack
+## Stack
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -24,24 +24,24 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## 🎄 Activity
+## Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="santa-snake-dark.svg">
   <img src="santa-snake.svg" alt="Santa snake leaves its house, eats my contribution gifts, grows and goes home">
 </picture>
 
-## ⭐ Projects
+## Projects
 
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/Yernazar-KBTU/VoroniX"><b>🤖 VoroniX</b></a><br>AI assistant and CRM platform. Team project, I'm the project lead.</td>
-    <td width="50%"><a href="https://github.com/Yernazar-KBTU/ashborn"><b>🔥 Ashborn</b></a><br>Painted 2D action platformer in the browser.</td>
+    <td width="50%"><a href="https://github.com/Yernazar-KBTU/VoroniX"><b>VoroniX</b></a><br>AI assistant and CRM platform. Team project, I'm the project lead.</td>
+    <td width="50%"><a href="https://github.com/Yernazar-KBTU/ashborn"><b>Ashborn</b></a><br>Painted 2D action platformer in the browser.</td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/Yernazar-KBTU/Ritm"><b>🗓 Ritm</b></a><br>Schedule and study-planning app.</td>
-    <td width="50%"><a href="https://github.com/Yernazar-KBTU/cybersec-lectures"><b>🛡 cybersec-lectures</b></a><br>Cisco Cybersecurity Essentials lecture notes.</td>
+    <td width="50%"><a href="https://github.com/Yernazar-KBTU/Ritm"><b>Ritm</b></a><br>Schedule and study-planning app.</td>
+    <td width="50%"><a href="https://github.com/Yernazar-KBTU/cybersec-lectures"><b>cybersec-lectures</b></a><br>Cisco Cybersecurity Essentials lecture notes.</td>
   </tr>
 </table>
 
-<p align="center">❄️ Thanks for stopping by, and Happy New Year! ❄️</p>
+<p align="center">Thanks for stopping by, and Happy New Year!</p>

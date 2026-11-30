@@ -44,10 +44,10 @@
     </g>
 
     <!-- text -->
-    <text class="title" x="40" y="105">Hi, I'm Yernazar 👋</text>
+    <text class="title" x="40" y="105">Hi, I'm Yernazar</text>
     <g class="sub">
       <g class="line l1"><text class="type" x="40" y="145">3rd-year student at KBTU · Almaty</text></g>
-      <g class="line l2"><text class="type" x="40" y="145" fill="#ffd166">Day 1 of winter ❄️</text></g>
+      <g class="line l2"><text class="type" x="40" y="145" fill="#ffd166">Day 1 of winter</text></g>
     </g>
 
     <!-- snow -->

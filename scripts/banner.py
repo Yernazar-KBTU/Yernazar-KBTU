@@ -1,8 +1,8 @@
 """Render the profile banner with a seasonal line that changes every day (Almaty time).
 
-Dec 1 - end of Feb : "Day N of winter ❄️"
-Dec 31             : "New Year's Eve 🎄"
-Jan 1 - Jan 3      : "Happy New Year <year>! 🎄"
+Dec 1 - end of Feb : "Day N of winter"
+Dec 31             : "New Year's Eve"
+Jan 1 - Jan 3      : "Happy New Year <year>!"
 rest of the year   : no seasonal line, only the KBTU line is shown
 
 Usage: python scripts/banner.py <out.svg> [YYYY-MM-DD]
@@ -20,12 +20,12 @@ BG_VIDEO = os.path.join(HERE, "banner-bg.webp")
 
 def season_line(today):
     if today.month == 12 and today.day == 31:
-        return "New Year's Eve 🎄"
+        return "New Year's Eve"
     if today.month == 1 and today.day <= 3:
-        return f"Happy New Year {today.year}! 🎄"
+        return f"Happy New Year {today.year}!"
     if today.month == 12 or today.month <= 2:
         winter_start = dt.date(today.year if today.month == 12 else today.year - 1, 12, 1)
-        return f"Day {(today - winter_start).days + 1} of winter ❄️"
+        return f"Day {(today - winter_start).days + 1} of winter"
     return None
 
 
