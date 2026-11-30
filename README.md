@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" alt="#HelloWorld, I'm Yernazar" width="100%">
+  <img src="banner.svg" alt="Hi, I'm Yernazar" width="100%">
 </p>
 
 <p align="center">
