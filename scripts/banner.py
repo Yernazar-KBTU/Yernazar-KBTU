@@ -36,17 +36,52 @@ def background():
         return "data:image/webp;base64," + base64.b64encode(f.read()).decode()
 
 
+SLOT = 4.0          # seconds each subtitle line stays on screen
+START = 0.35        # pause before typing starts
+TYPE_DT = 0.055     # seconds per typed character
+ERASE_AT = 3.25     # when backspacing starts inside a slot
+ERASE_DT = 0.014    # seconds per erased character
+SIZE = 22           # subtitle font size (px)
+
+
+def esc(ch):
+    return {"&": "&amp;", "<": "&lt;", ">": "&gt;"}.get(ch, ch)
+
+
+def typed_subtitle(lines):
+    """Type each line letter by letter with a caret, backspace it, then show the next one.
+
+    Hidden letters get font-size 0, so they take no space and the caret always sits
+    right after the last typed letter.
+    """
+    total = SLOT * len(lines)
+    pct = lambda t: f"{100 * t / total:.3f}%"
+    css, out = [".ch{font-size:0}"], []
+    for k, (text, color) in enumerate(lines):
+        t0 = k * SLOT
+        css.append(f"@keyframes ln{k}{{0%,{pct(t0)}{{opacity:0}}{pct(t0 + .001)},{pct(t0 + SLOT - .001)}"
+                   f"{{opacity:1}}{pct(t0 + SLOT)},100%{{opacity:0}}}}")
+        spans, n = [], len(text)
+        for i, ch in enumerate(text):
+            on = t0 + START + i * TYPE_DT
+            off = t0 + ERASE_AT + (n - 1 - i) * ERASE_DT
+            css.append(f"@keyframes c{k}_{i}{{0%,{pct(on)}{{font-size:0}}{pct(on + .001)},{pct(off)}"
+                       f"{{font-size:{SIZE}px}}{pct(off + .001)},100%{{font-size:0}}}}")
+            spans.append(f'<tspan class="ch" style="animation:c{k}_{i} {total:.2f}s linear infinite">'
+                         f'{esc(ch)}</tspan>')
+        caret = (f'<tspan style="font-size:{SIZE}px;animation:blink 1s steps(1) infinite">|</tspan>')
+        out.append(f'      <g style="opacity:0;animation:ln{k} {total:.2f}s linear infinite">'
+                   f'<text x="40" y="145" fill="{color}" xml:space="preserve">{"".join(spans)}{caret}</text></g>')
+    return f"<style>{''.join(css)}</style>\n" + "\n".join(out)
+
+
 def render(today):
     svg = open(TEMPLATE, encoding="utf-8").read().replace("{{BG_VIDEO}}", background())
     line = season_line(today)
+    lines = [("3rd-year student at KBTU · Almaty", "#cfe8ff")]
     if line:
-        block = (f'      <g class="line l2"><text class="type" x="40" y="145" '
-                 f'fill="#ffd166">{line}</text></g>')
-    else:
-        block = ""
-        # only the KBTU line: keep it on screen all the time
-        svg = svg.replace(".l1{animation:show 8s infinite 0s}", ".l1{opacity:1}")
-    return svg.replace("{{SEASON_LINE}}", block), line
+        lines.append((line, "#ffd166"))
+    return svg.replace("{{SUBTITLE}}", typed_subtitle(lines)), line
 
 
 if __name__ == "__main__":

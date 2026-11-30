@@ -10,11 +10,6 @@
       .title{font-size:40px;font-weight:700;fill:#ffffff}
       .sub{font-size:22px;fill:#cfe8ff}
       .line{opacity:0}
-      .l1{animation:show 8s infinite 0s}
-      .l2{animation:show 8s infinite 4s}
-      @keyframes show{0%{opacity:1}49.9%{opacity:1}50%,100%{opacity:0}}
-      .type{animation:type 4s steps(28) infinite}
-      @keyframes type{0%{clip-path:inset(0 100% 0 0)}45%,85%{clip-path:inset(0 0 0 0)}100%{clip-path:inset(0 100% 0 0)}}
       .caret{animation:blink 1s steps(1) infinite}
       @keyframes blink{50%{opacity:0}}
       .bulb{animation:glow 1.6s ease-in-out infinite}
@@ -46,8 +41,7 @@
     <!-- text -->
     <text class="title" x="40" y="105">Hi, I'm Yernazar</text>
     <g class="sub">
-      <g class="line l1"><text class="type" x="40" y="145">3rd-year student at KBTU · Almaty</text></g>
-{{SEASON_LINE}}
+{{SUBTITLE}}
     </g>
 
     <!-- snow -->
