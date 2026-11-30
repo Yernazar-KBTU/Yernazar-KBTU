@@ -8,8 +8,6 @@ Building **[VoroniX](https://github.com/Yernazar-KBTU/VoroniX)**: AI chatbots co
 
 ## Activity
 
-<img src="activity.svg" alt="Yernazar's GitHub contributions, last 6 months" width="398">
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="snake-dark.svg">
   <img src="snake.svg" alt="Snake eating my contribution graph">
